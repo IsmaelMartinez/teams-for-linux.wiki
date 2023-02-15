@@ -17,5 +17,5 @@ filename="teams-for-linux-${latest_tag:1}.x86_64.rpm"
 uri_to_download="${url}/download/${latest_tag}/${filename}"
 
 curl -sSfL "$uri_to_download" -o "/tmp/${filename}" &&
-  $zin /tmp/zoom_openSUSE_x86_64.rpm
+  $zin "/tmp/${filename}"
 ```
